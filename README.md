@@ -1,1 +1,22 @@
-# roots
+import math
+a= int(input("Enter a:"))
+b=int(input("Enter b:"))
+c=int(input("Enter c:"))
+d=(b*b)-(4*a*c)
+if d>=0:
+    print("Roots are:")
+    x1= b+math.sqrt(d)/(2*a)
+    x2= b-math.sqrt(d)/(2*a)
+    print(" x1 = =",x1)
+    print(" x2 = =",x2)
+else:
+    print("Roots are imaginary")
+
+OUTPUT:
+Enter a:9
+Enter b:7
+Enter c:0
+Roots are:
+ x1 = = 7.388888888888889
+ x2 = = 6.611111111111111
+
